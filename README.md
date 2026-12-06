@@ -4,7 +4,9 @@ Dashboard de la Tarea 4 del curso Programación para el análisis de datos (2030
 
 ![Dashboard funcionando](captura-dashboard.png)
 
-**Dashboard publicado:** pendiente de enlazar en Streamlit Community Cloud. El repositorio ya está listo para desplegar con `app.py`.
+**Código:** https://github.com/Juancho2406/tarea4-plantas-electricas
+
+**Dashboard publicado:** el repositorio está listo. La dirección de Streamlit Community Cloud se agrega aquí en cuanto quede el despliegue (Create app, repositorio `tarea4-plantas-electricas`, rama `main`, archivo `app.py`).
 
 ## De qué trata
 
